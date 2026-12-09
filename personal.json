@@ -583,11 +583,6 @@
     "nombre": "MARIA CRISTINA GARCIA GOMEZ",
     "cargo": "auxiliar de enfermeria"
   },
-  "1037391998": {
-    "nombre": "NATALIA ANDREA DAVID HIGUITA",
-    "cargo": "AGUDOS RUTA",
-    "activo": true
-  },
   "32257754": {
     "nombre": "MARIA ISABEL BEDOYA BORJA",
     "cargo": "auxiliar de enfermeria"
@@ -664,12 +659,21 @@
     "nombre": "MONICA PATRICIA FLOREZ MORALES",
     "cargo": "auxiliar de enfermeria"
   },
+  "1037391998": {
+    "nombre": "NATALIA ANDREA DAVID HIGUITA",
+    "cargo": "AGUDOS RUTA",
+    "activo": true
+  },
   "1088012002": {
     "nombre": "NATALIA GIRALDO MARTINEZ",
     "cargo": "auxiliar de enfermeria"
   },
   "1020423451": {
     "nombre": "NATALIA VANEGAS AGUDELO",
+    "cargo": "auxiliar de enfermeria"
+  },
+  "1042765324": {
+    "nombre": "NATALY ROLDAN GONZALEZ",
     "cargo": "auxiliar de enfermeria"
   },
   "1005653751": {
@@ -876,4 +880,3 @@
     "nombre": "ZORAIDA CRISTINA JARAMILLO VASQUEZ",
     "cargo": "auxiliar de enfermeria"
   }
-}
