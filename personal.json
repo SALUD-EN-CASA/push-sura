@@ -19,6 +19,10 @@
     "nombre": "AMALIA PATRICIA MAZUERA ORTIZ",
     "cargo": "auxiliar de enfermeria"
   },
+  "48679352": {
+    "nombre": "AMELIA ROJAS CAPAZ",
+    "cargo": "auxiliar de enfermeria"
+  },
   "1066733936": {
     "nombre": "AMIRA PERDOMO RIQUEME",
     "cargo": "auxiliar de enfermeria"
@@ -43,8 +47,16 @@
     "nombre": "ANA SOFIA BARRIOS MEJIA",
     "cargo": "auxiliar de enfermeria"
   },
+  "43976284": {
+    "nombre": "ANDREA MONTOYA OQUENDO",
+    "cargo": "auxiliar de enfermeria"
+  },
   "71750998": {
     "nombre": "ANDRES MAURICIO MARIN MOSQUERA",
+    "cargo": "auxiliar de enfermeria"
+  },
+  "1152215418": {
+    "nombre": "ANGIE CAROLINA MONTES LOPEZ",
     "cargo": "auxiliar de enfermeria"
   },
   "1035876094": {
@@ -87,6 +99,10 @@
     "nombre": "CARLOS ALBERTO SIERRA DOMINGUEZ",
     "cargo": "auxiliar de enfermeria"
   },
+  "1037611707": {
+    "nombre": "CAROLINA GOMEZ VALENCIA",
+    "cargo": "auxiliar de enfermeria"
+  },
   "1065003376": {
     "nombre": "CAROLINA HERNANDEZ ARIAS",
     "cargo": "auxiliar de enfermeria"
@@ -123,12 +139,24 @@
     "nombre": "CINDY MARYORI GIRALDO LONGAS",
     "cargo": "auxiliar de enfermeria"
   },
+  "1017223468": {
+    "nombre": "CINDY PAOLA CARDONA AGUIRRE",
+    "cargo": "auxiliar de enfermeria"
+  },
   "1128434767": {
     "nombre": "CLAUDIA FERNANDA ORREGO GIRALDO",
     "cargo": "auxiliar de enfermeria"
   },
   "1038626057": {
     "nombre": "CLAUDIA MARCELA TORRES CARDONA",
+    "cargo": "auxiliar de enfermeria"
+  },
+  "21553507": {
+    "nombre": "CLAUDIA PATRICIA LOPEZ ROJAS",
+    "cargo": "auxiliar de enfermeria"
+  },
+  "98704293": {
+    "nombre": "CRISTIAN AGUDELO",
     "cargo": "auxiliar de enfermeria"
   },
   "1017277871": {
@@ -283,6 +311,10 @@
     "nombre": "GENESIS BEATRIZ CIFUENTES URIBE",
     "cargo": "auxiliar de enfermeria"
   },
+  "71295780": {
+    "nombre": "GIOVANNI LONDOÑO SANCHEZ",
+    "cargo": "auxiliar de enfermeria"
+  },
   "1017188256": {
     "nombre": "GLENNIS MILE GARCIA LONDOÑO",
     "cargo": "auxiliar de enfermeria"
@@ -407,6 +439,10 @@
     "nombre": "KAREN DAHIANA GUZMAN ALVAREZ",
     "cargo": "auxiliar de enfermeria"
   },
+  "1128482355": {
+    "nombre": "KATHERINE MILDREY PINEDA GIRALDO",
+    "cargo": "auxiliar de enfermeria"
+  },
   "1033342533": {
     "nombre": "KELLY FERNANDA ROJAS VALLE",
     "cargo": "auxiliar de enfermeria"
@@ -419,12 +455,20 @@
     "nombre": "LAURA PEREZ MUÑOZ",
     "cargo": "auxiliar de enfermeria"
   },
+  "1037585021": {
+    "nombre": "LEDY YULYE VILLA MARTINEZ",
+    "cargo": "auxiliar de enfermeria"
+  },
   "1000758236": {
     "nombre": "LEIDY CAROLINA HENAO SARRAZOLA",
     "cargo": "auxiliar de enfermeria"
   },
   "1035866990": {
     "nombre": "LEIDY JOHANNA SALAZAR VALLE",
+    "cargo": "auxiliar de enfermeria"
+  },
+  "1020446913": {
+    "nombre": "LEIDY LAURA CASTRO MUÑOZ",
     "cargo": "auxiliar de enfermeria"
   },
   "1017127462": {
@@ -453,6 +497,10 @@
   },
   "1017218241": {
     "nombre": "LILIANA MARIA GIRALDO",
+    "cargo": "auxiliar de enfermeria"
+  },
+  "1041610859": {
+    "nombre": "LINA MARIA AYALA GIRALDO",
     "cargo": "auxiliar de enfermeria"
   },
   "43971769": {
@@ -509,6 +557,10 @@
   },
   "1214744197": {
     "nombre": "LUISA FERNANDA PORRAS RAMIREZ",
+    "cargo": "auxiliar de enfermeria"
+  },
+  "1007240797": {
+    "nombre": "LUISA FERNANDA SANCHEZ MARIN",
     "cargo": "auxiliar de enfermeria"
   },
   "1026150560": {
@@ -583,11 +635,6 @@
     "nombre": "MARIA CRISTINA GARCIA GOMEZ",
     "cargo": "auxiliar de enfermeria"
   },
-  "1037391998": {
-    "nombre": "NATALIA ANDREA DAVID HIGUITA",
-    "cargo": "AGUDOS RUTA",
-    "activo": true
-  },
   "32257754": {
     "nombre": "MARIA ISABEL BEDOYA BORJA",
     "cargo": "auxiliar de enfermeria"
@@ -600,8 +647,16 @@
     "nombre": "MARIA LILIANA BETANCUR NARANJO",
     "cargo": "auxiliar de enfermeria"
   },
+  "1037370145": {
+    "nombre": "MARIA PAULA BUSTAMANTE CANO",
+    "cargo": "auxiliar de enfermeria"
+  },
   "1044120830": {
     "nombre": "MARIA YURANY CHAVARRIA CORREA",
+    "cargo": "auxiliar de enfermeria"
+  },
+  "1020109290": {
+    "nombre": "MARIANA CALLE RIOS",
     "cargo": "auxiliar de enfermeria"
   },
   "1015067015": {
@@ -664,6 +719,11 @@
     "nombre": "MONICA PATRICIA FLOREZ MORALES",
     "cargo": "auxiliar de enfermeria"
   },
+  "1037391998": {
+    "nombre": "NATALIA ANDREA DAVID HIGUITA",
+    "cargo": "AGUDOS RUTA",
+    "activo": true
+  },
   "1088012002": {
     "nombre": "NATALIA GIRALDO MARTINEZ",
     "cargo": "auxiliar de enfermeria"
@@ -678,6 +738,10 @@
   },
   "1005653751": {
     "nombre": "NAYESKA ZULLAY GARCIA BUSTOS",
+    "cargo": "auxiliar de enfermeria"
+  },
+  "1023973272": {
+    "nombre": "NOLA DANIELA PALACIO CASTRO",
     "cargo": "auxiliar de enfermeria"
   },
   "71750602": {
@@ -710,6 +774,10 @@
   },
   "71698055": {
     "nombre": "RUBEN DARIO SUAZA PEDRAZA",
+    "cargo": "auxiliar de enfermeria"
+  },
+  "43920618": {
+    "nombre": "RUTH BEATRIZ BERRIO",
     "cargo": "auxiliar de enfermeria"
   },
   "43257529": {
@@ -866,6 +934,10 @@
   },
   "1000568723": {
     "nombre": "YULEISY PATIÑO ACEVEDO",
+    "cargo": "auxiliar de enfermeria"
+  },
+  "1128399706": {
+    "nombre": "YULIANA ANDREA RIVERA VALLES",
     "cargo": "auxiliar de enfermeria"
   },
   "43822622": {
